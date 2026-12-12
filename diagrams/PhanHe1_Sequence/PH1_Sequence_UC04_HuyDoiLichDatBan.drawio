@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Antigravity">
+  <diagram id="ph1_seq_uc04" name="HuyDoiLichDatBan">
+    <mxGraphModel dx="1240" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="1080" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Mainframe sd -->
+        <mxCell id="sd_frame" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.5;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="1208" height="1048" as="geometry"/>
+        </mxCell>
+        <mxCell id="sd_tag" value="&lt;b&gt;sd&lt;/b&gt; HuyDoiLichDatBan" style="shape=card;whiteSpace=wrap;html=1;size=12;direction=west;flipV=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;align=left;spacingLeft=10;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="16" y="16" width="210" height="30" as="geometry"/>
+        </mxCell>
+
+        <!-- Lifeline 1: :NguoiDatBan -->
+        <mxCell id="ll_u" value=":NguoiDatBan" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.4;fontFamily=Arial;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="150" y="56" width="30" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="bar_u" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="160" y="128" width="10" height="920" as="geometry"/>
+        </mxCell>
+
+        <!-- Lifeline 2: :HeThongRestoChain -->
+        <mxCell id="ll_sys" value=":HeThongRestoChain" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.4;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="387.5" y="68" width="185" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="line_sys" value="" style="endArrow=none;dashed=1;dashPattern=7 5;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="480" y="108" as="sourcePoint"/>
+            <mxPoint x="480" y="1048" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Lifeline 3: :CoSoDuLieu -->
+        <mxCell id="ll_db" value=":CoSoDuLieu" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.4;fontFamily=Arial;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="840" y="68" width="160" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="line_db" value="" style="endArrow=none;dashed=1;dashPattern=7 5;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="108" as="sourcePoint"/>
+            <mxPoint x="920" y="1048" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- BREAK 1: Không tìm thấy phiếu -->
+        <mxCell id="frag_b1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="42" y="274" width="483" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragop_b1" value="&lt;b&gt;break&lt;/b&gt;" style="shape=card;whiteSpace=wrap;html=1;size=10;direction=west;flipV=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;align=left;spacingLeft=8;fontFamily=Arial;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="42" y="274" width="67" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragg_b1" value="[phieu == null]" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="205" y="278" width="120" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- BREAK 2: Phiếu không đủ điều kiện sửa/hủy -->
+        <mxCell id="frag_b2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="42" y="458" width="483" height="66" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragop_b2" value="&lt;b&gt;break&lt;/b&gt;" style="shape=card;whiteSpace=wrap;html=1;size=10;direction=west;flipV=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;align=left;spacingLeft=8;fontFamily=Arial;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="42" y="458" width="67" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragg_b2" value="[coTheSua == false]" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="205" y="462" width="145" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- ALT: Đổi lịch vs Hủy đặt bàn -->
+        <mxCell id="frag_alt" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.3;" vertex="1" parent="1">
+          <mxGeometry x="105" y="556" width="860" height="466" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragop_alt" value="&lt;b&gt;alt&lt;/b&gt;" style="shape=card;whiteSpace=wrap;html=1;size=10;direction=west;flipV=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;align=left;spacingLeft=8;fontFamily=Arial;fontSize=11.5;" vertex="1" parent="1">
+          <mxGeometry x="105" y="556" width="54" height="24" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragg_alt1" value="[loaiThaoTac == DOI_LICH]" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="525" y="560" width="180" height="20" as="geometry"/>
+        </mxCell>
+        <!-- BREAK 3 inside DOI_LICH: khung giờ mới hết bàn -->
+        <mxCell id="frag_b3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="122" y="670" width="390" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragop_b3" value="&lt;b&gt;break&lt;/b&gt;" style="shape=card;whiteSpace=wrap;html=1;size=10;direction=west;flipV=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;align=left;spacingLeft=8;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="122" y="670" width="64" height="22" as="geometry"/>
+        </mxCell>
+        <mxCell id="fragg_b3" value="[conTrongMoi == false]" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="215" y="673" width="150" height="18" as="geometry"/>
+        </mxCell>
+
+        <mxCell id="fragdiv_alt" value="" style="endArrow=none;dashed=1;dashPattern=6 4;html=1;strokeColor=#000000;strokeWidth=1.2;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="105" y="876" as="sourcePoint"/>
+            <mxPoint x="965" y="876" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fragg_alt2" value="[loaiThaoTac == HUY_DAT_BAN]" style="text;html=1;strokeColor=none;fillColor=#FFFFFF;align=left;verticalAlign=middle;fontFamily=Arial;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="525" y="880" width="200" height="20" as="geometry"/>
+        </mxCell>
+
+        <!-- ACTIVATION BARS -->
+        <mxCell id="act_sys" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="475" y="168" width="10" height="866" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_db1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="915" y="204" width="10" height="44" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_self1" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="480" y="384" width="10" height="40" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_db2" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="915" y="604" width="10" height="42" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_db3" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="915" y="766" width="10" height="46" as="geometry"/>
+        </mxCell>
+        <mxCell id="act_db4" value="" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.2;" vertex="1" parent="1">
+          <mxGeometry x="915" y="920" width="10" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- MESSAGES -->
+        <mxCell id="msg_1" value="huyHoacDoiLichDatBan(tuKhoa, loaiThaoTac, gioMoi, soKhachMoi, lyDo)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="170" y="168" as="sourcePoint"/>
+            <mxPoint x="475" y="168" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_2" value="timPhieuDatBanVaBanLienKet(tuKhoa)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="485" y="204" as="sourcePoint"/>
+            <mxPoint x="915" y="204" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_3" value="phieu = timPhieuDatBanVaBanLienKet: phieu" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="915" y="248" as="sourcePoint"/>
+            <mxPoint x="485" y="248" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_4" value="huyHoacDoiLichDatBan: &quot;KHONG_TIM_THAY_PHIEU&quot;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="475" y="318" as="sourcePoint"/>
+            <mxPoint x="170" y="318" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Self-call: kiemTraSua -->
+        <mxCell id="msg_5" value="kiemTraSua(phieu)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.25;fontFamily=Arial;fontSize=11;align=left;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="10" relative="1" as="geometry">
+            <mxPoint x="485" y="364" as="sourcePoint"/>
+            <mxPoint x="490" y="384" as="targetPoint"/>
+            <Array as="points"><mxPoint x="529" y="364"/><mxPoint x="529" y="384"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_6" value="coTheSua = kiemTraSua: coTheSua" style="endArrow=open;endFill=0;dashed=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.25;fontFamily=Arial;fontSize=11;align=left;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry x="0.1" y="10" relative="1" as="geometry">
+            <mxPoint x="490" y="424" as="sourcePoint"/>
+            <mxPoint x="485" y="442" as="targetPoint"/>
+            <Array as="points"><mxPoint x="529" y="424"/><mxPoint x="529" y="442"/></Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_7" value="huyHoacDoiLichDatBan: &quot;PHIEU_KHONG_THE_CHINH_SUA&quot;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="475" y="502" as="sourcePoint"/>
+            <mxPoint x="170" y="502" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Alt 1: DOI_LICH -->
+        <mxCell id="msg_8" value="kiemTraVaKhoaBanTheoLichMoi(phieu.dsBan, gioMoi, soKhachMoi)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="485" y="604" as="sourcePoint"/>
+            <mxPoint x="915" y="604" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_9" value="conTrongMoi = kiemTraVaKhoaBanTheoLichMoi: conTrongMoi" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="915" y="646" as="sourcePoint"/>
+            <mxPoint x="485" y="646" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_10" value="huyHoacDoiLichDatBan: &quot;KHUNG_GIO_MOI_HET_BAN&quot;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=10.5;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="475" y="712" as="sourcePoint"/>
+            <mxPoint x="170" y="712" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_11" value="capNhatLichDatBanVaBan(phieu.maDatBan, gioMoi, soKhachMoi)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="485" y="766" as="sourcePoint"/>
+            <mxPoint x="915" y="766" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_12" value="kq = capNhatLichDatBanVaBan: kq" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="915" y="812" as="sourcePoint"/>
+            <mxPoint x="485" y="812" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_13" value="huyHoacDoiLichDatBan: &quot;DOI_LICH_THANH_CONG&quot;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="475" y="848" as="sourcePoint"/>
+            <mxPoint x="170" y="848" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- Alt 2: HUY_DAT_BAN -->
+        <mxCell id="msg_14" value="huyPhieuVaGiaiPhongBanTrong(phieu.maDatBan, lyDo)" style="endArrow=block;endFill=1;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="485" y="920" as="sourcePoint"/>
+            <mxPoint x="915" y="920" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_15" value="kq = huyPhieuVaGiaiPhongBanTrong: kq" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="915" y="968" as="sourcePoint"/>
+            <mxPoint x="485" y="968" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg_16" value="huyHoacDoiLichDatBan: &quot;HUY_DAT_BAN_THANH_CONG&quot;" style="endArrow=open;endFill=0;dashed=1;dashPattern=6 4;html=1;rounded=0;strokeColor=#000000;strokeWidth=1.3;fontFamily=Arial;fontSize=11;labelBackgroundColor=#FFFFFF;" edge="1" parent="1">
+          <mxGeometry y="12" relative="1" as="geometry">
+            <mxPoint x="475" y="1002" as="sourcePoint"/>
+            <mxPoint x="170" y="1002" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+
+        <!-- NOTES -->
+        <mxCell id="note_1" value="Chỉ cho sửa/hủy khi trangThai thuộc&lt;br&gt;{ChoXacNhan, DaXacNhan} (chưa nhận bàn,&lt;br&gt;chưa hủy và chưa quá giờ)." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.15;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="560" y="458" width="325" height="62" as="geometry"/>
+        </mxCell>
+        <mxCell id="nlink_1" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#444444;strokeWidth=1.1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="525" y="490" as="sourcePoint"/>
+            <mxPoint x="560" y="488" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_2" value="Chuyển PhieuDatBan.trangThai = DaHuy&lt;br&gt;và giải phóng Ban.trangThai = Trong&lt;br&gt;trong giao dịch nguyên tử (ACID)." style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;size=12;fillColor=#FFFFFF;strokeColor=#000000;strokeWidth=1.15;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontFamily=Arial;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="985" y="910" width="225" height="68" as="geometry"/>
+        </mxCell>
+        <mxCell id="nlink_2" value="" style="endArrow=none;dashed=1;html=1;strokeColor=#444444;strokeWidth=1.1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="925" y="944" as="sourcePoint"/>
+            <mxPoint x="985" y="944" as="targetPoint"/>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
